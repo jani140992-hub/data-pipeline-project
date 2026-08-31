@@ -1,0 +1,227 @@
+# Core Dependencies
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+pydantic==2.5.0
+pydantic-settings==2.1.0
+python-multipart==0.0.6
+
+# Web Framework
+flask==3.0.0
+flask-cors==4.0.0
+flask-sqlalchemy==3.1.1
+flask-migrate==4.0.5
+
+# Data Processing
+pandas==2.1.3
+numpy==1.26.2
+apache-spark==3.5.0
+pyspark==3.5.0
+scikit-learn==1.3.2
+scipy==1.11.4
+
+# Database
+sqlalchemy==2.0.23
+psycopg2-binary==2.9.9
+pymongo==4.6.0
+redis==5.0.1
+alembic==1.12.1
+
+# Message Queue
+kafka-python==2.0.2
+pika==1.3.2
+celery==5.3.4
+
+# API Clients
+requests==2.31.0
+httpx==0.25.2
+aiohttp==3.9.1
+
+# Data Formats
+pyarrow==14.0.1
+parquet==1.3.1
+openpyxl==3.1.2
+xlrd==2.0.1
+lxml==4.9.3
+xmltodict==0.13.0
+
+# Validation
+jsonschema==4.20.0
+cerberus==1.3.5
+marshmallow==3.20.1
+
+# Monitoring
+prometheus-client==0.19.0
+opentelemetry-api==1.21.0
+opentelemetry-sdk==1.21.0
+opentelemetry-instrumentation-fastapi==0.42b0
+opentelemetry-instrumentation-flask==0.42b0
+
+# Logging
+loguru==0.7.2
+python-json-logger==2.0.7
+structlog==23.2.0
+
+# Testing
+pytest==7.4.3
+pytest-cov==4.1.0
+pytest-asyncio==0.21.1
+pytest-mock==3.12.0
+pytest-xdist==3.5.0
+responses==0.24.1
+factory-boy==3.3.0
+faker==20.1.0
+
+# Code Quality
+black==23.12.0
+flake8==6.1.0
+mypy==1.7.1
+isort==5.13.2
+pylint==3.0.3
+bandit==1.7.6
+
+# Documentation
+sphinx==7.2.6
+sphinx-rtd-theme==2.0.0
+mkdocs==1.5.3
+mkdocs-material==9.5.3
+
+# Utilities
+python-dotenv==1.0.0
+click==8.1.7
+typer==0.9.0
+rich==13.7.0
+tqdm==4.66.1
+python-dateutil==2.8.2
+pytz==2023.3
+
+# Security
+cryptography==41.0.7
+pyjwt==2.8.0
+passlib==1.7.4
+python-keycloak==3.8.0
+
+# Scheduler
+apscheduler==3.10.4
+schedule==1.2.0
+
+# Cloud Storage
+boto3==1.34.11
+google-cloud-storage==2.13.0
+azure-storage-blob==12.19.0
+
+# Data Visualization
+plotly==5.18.0
+bokeh==3.3.0
+matplotlib==3.8.2
+seaborn==0.13.0
+
+# Machine Learning
+tensorflow==2.15.0
+torch==2.1.1
+transformers==4.35.2
+xgboost==2.0.2
+lightgbm==4.1.0
+
+# Time Series
+statsmodels==0.14.0
+prophet==1.1.4
+
+# Natural Language Processing
+nltk==3.8.1
+spacy==3.7.2
+textblob==0.17.1
+
+# Geospatial
+geopandas==0.14.1
+shapely==2.0.2
+
+# Performance
+uvloop==0.19.0
+orjson==3.9.10
+
+# Configuration
+omegaconf==2.3.0
+hydra-core==1.3.2
+
+# Database Migrations
+alembic==1.12.1
+flyway==0.0.1
+
+# HTTP
+gunicorn==21.2.0
+hypercorn==0.14.3
+
+# WebSocket
+websockets==12.0
+socketio==5.11.0
+python-socketio==5.11.0
+
+# Cache
+cachetools==5.3.2
+diskcache==5.6.3
+
+# Rate Limiting
+slowapi==0.1.9
+flask-limiter==3.5.0
+
+# Authentication
+authlib==1.2.1
+python-social-auth==0.3.6
+
+# ORM
+databases==0.8.0
+ormar==1.0.1
+tortoise-orm==0.20.0
+
+# Async
+asyncpg==0.29.0
+aiomysql==0.2.0
+aiosqlite==0.19.0
+
+# Task Queue
+dramatiq==1.15.0
+rq==1.15.1
+
+# File Processing
+pillow==10.1.0
+python-magic==0.4.27
+chardet==5.2.0
+
+# Compression
+zstandard==0.22.0
+lz4==4.3.2
+
+# Hashing
+hashlib-compat==1.0.1
+xxhash==3.4.1
+
+# Network
+netifaces==0.11.0
+psutil==5.9.6
+
+# Development
+ipython==8.18.1
+jupyter==1.0.0
+ipywidgets==8.1.1
+
+# Production
+supervisor==4.2.5
+honcho==1.1.0
+circus==0.18.0
+
+# Load Testing
+locust==2.17.0
+vegeta==0.0.0
+
+# Profiling
+py-spy==0.3.14
+memory-profiler==0.61.0
+
+# Debugging
+ipdb==0.13.13
+pdbpp==0.10.3
+
+# Type Stubs
+types-requests==2.31.0.10
+types-redis==4.6.0.11
+types-pytz==2023.3.1.0
